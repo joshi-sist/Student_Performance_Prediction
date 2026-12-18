@@ -1,4 +1,4 @@
-# Student Performance Prediction - AI Portfolio
+﻿# Student Performance Prediction - AI Portfolio
 
 ## Student and Course Information
 
